@@ -1,0 +1,1049 @@
+GIT
+  remote: https://github.com/galetahub/ckeditor.git
+  revision: f9e48420ccb6dc99f4453397554a6ae60bc2274b
+  specs:
+    ckeditor (5.1.0)
+      orm_adapter (~> 0.5.0)
+
+GIT
+  remote: https://github.com/hole19/kt-paperclip-av-transcoder.git
+  revision: 61635f2a62d0d2cab36922c0200d7e36863dbdb1
+  specs:
+    paperclip-av-transcoder (0.6.4)
+      av (~> 0.9.0)
+      kt-paperclip (>= 2.5.2)
+
+GIT
+  remote: https://github.com/laserlemon/figaro.git
+  revision: a2d7dcb70c1af1e758089b7d529e0089177c5f51
+  specs:
+    figaro (1.3.0)
+      thor (>= 0.14.0, < 2)
+
+GIT
+  remote: https://github.com/mimemagicrb/mimemagic
+  revision: c0feb9e227900dfd87925387376263f11f63c1a4
+  tag: v0.3.8
+  specs:
+    mimemagic (0.3.8)
+      nokogiri (~> 1)
+
+GIT
+  remote: https://github.com/njh/ruby-mqtt.git
+  revision: d1a9ad7093c7259f8b53c8a7287609c5501a8aa3
+  specs:
+    mqtt (0.5.0)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    RubyInline (3.12.5)
+      ZenTest (~> 4.3)
+    ZenTest (4.11.2)
+    actioncable (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      nio4r (~> 2.0)
+      websocket-driver (>= 0.6.1)
+      zeitwerk (~> 2.6)
+    actionmailbox (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      activejob (= 7.1.3.4)
+      activerecord (= 7.1.3.4)
+      activestorage (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      mail (>= 2.7.1)
+      net-imap
+      net-pop
+      net-smtp
+    actionmailer (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      actionview (= 7.1.3.4)
+      activejob (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      mail (~> 2.5, >= 2.5.4)
+      net-imap
+      net-pop
+      net-smtp
+      rails-dom-testing (~> 2.2)
+    actionpack (7.1.3.4)
+      actionview (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      nokogiri (>= 1.8.5)
+      racc
+      rack (>= 2.2.4)
+      rack-session (>= 1.0.1)
+      rack-test (>= 0.6.3)
+      rails-dom-testing (~> 2.2)
+      rails-html-sanitizer (~> 1.6)
+    actiontext (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      activerecord (= 7.1.3.4)
+      activestorage (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      globalid (>= 0.6.0)
+      nokogiri (>= 1.8.5)
+    actionview (7.1.3.4)
+      activesupport (= 7.1.3.4)
+      builder (~> 3.1)
+      erubi (~> 1.11)
+      rails-dom-testing (~> 2.2)
+      rails-html-sanitizer (~> 1.6)
+    activejob (7.1.3.4)
+      activesupport (= 7.1.3.4)
+      globalid (>= 0.3.6)
+    activemodel (7.1.3.4)
+      activesupport (= 7.1.3.4)
+    activemodel-serializers-xml (1.0.3)
+      activemodel (>= 5.0.0.a)
+      activesupport (>= 5.0.0.a)
+      builder (~> 3.1)
+    activerecord (7.1.3.4)
+      activemodel (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      timeout (>= 0.4.0)
+    activerecord-import (2.2.0)
+      activerecord (>= 4.2)
+    activestorage (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      activejob (= 7.1.3.4)
+      activerecord (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      marcel (~> 1.0)
+    activesupport (7.1.3.4)
+      base64
+      bigdecimal
+      concurrent-ruby (~> 1.0, >= 1.0.2)
+      connection_pool (>= 2.2.5)
+      drb
+      i18n (>= 1.6, < 2)
+      minitest (>= 5.1)
+      mutex_m
+      tzinfo (~> 2.0)
+    addressable (2.7.0)
+      public_suffix (>= 2.0.2, < 5.0)
+    adminlte2-rails (0.0.6)
+      bootstrap-sass (~> 3.3.4.1)
+    airbrussh (1.2.0)
+      sshkit (>= 1.6.1, != 1.7.0)
+    ajax-datatables-rails (1.0.0)
+      railties (>= 4.2)
+    android_key_attestation (0.3.0)
+    annotate (3.2.0)
+      activerecord (>= 3.2, < 8.0)
+      rake (>= 10.4, < 14.0)
+    api-pagination (4.7.1)
+    ast (2.3.0)
+    audited (5.6.0)
+      activerecord (>= 5.2, < 7.2)
+      activesupport (>= 5.2, < 7.2)
+    autoprefixer-rails (7.1.0)
+      execjs
+    av (0.9.0)
+      cocaine (~> 0.5.3)
+    awesome_print (1.8.0)
+    aws-eventstream (1.4.0)
+    aws-partitions (1.1255.0)
+    aws-sdk-core (3.250.0)
+      aws-eventstream (~> 1, >= 1.3.0)
+      aws-partitions (~> 1, >= 1.992.0)
+      aws-sigv4 (~> 1.9)
+      base64
+      bigdecimal
+      jmespath (~> 1, >= 1.6.1)
+      logger
+    aws-sdk-kms (1.129.0)
+      aws-sdk-core (~> 3, >= 3.248.0)
+      aws-sigv4 (~> 1.5)
+    aws-sdk-s3 (1.224.0)
+      aws-sdk-core (~> 3, >= 3.248.0)
+      aws-sdk-kms (~> 1)
+      aws-sigv4 (~> 1.5)
+    aws-sigv4 (1.12.1)
+      aws-eventstream (~> 1, >= 1.0.2)
+    axiom-types (0.1.1)
+      descendants_tracker (~> 0.0.4)
+      ice_nine (~> 0.11.0)
+      thread_safe (~> 0.3, >= 0.3.1)
+    base64 (0.3.0)
+    bcrypt (3.1.22)
+    bigdecimal (4.1.2)
+    bindata (2.5.1)
+    bindex (0.8.1)
+    bootsnap (1.24.5)
+      msgpack (~> 1.2)
+    bootstrap-kaminari-views (0.0.5)
+      kaminari (>= 0.13)
+      rails (>= 3.1)
+    bootstrap-sass (3.3.4.1)
+      autoprefixer-rails (>= 5.0.0.1)
+      sass (>= 3.2.19)
+    bootstrap3-datetimepicker-rails (4.17.47)
+      momentjs-rails (>= 2.8.1)
+    brakeman (5.0.4)
+    browser (2.5.3)
+    builder (3.3.0)
+    bullet (8.1.2)
+      activesupport (>= 3.0.0)
+      uniform_notifier (~> 1.11)
+    capistrano (3.8.1)
+      airbrussh (>= 1.0.0)
+      i18n
+      rake (>= 10.0.0)
+      sshkit (>= 1.9.0)
+    capistrano-bundler (1.2.0)
+      capistrano (~> 3.1)
+      sshkit (~> 1.2)
+    capistrano-rails (1.2.3)
+      capistrano (~> 3.1)
+      capistrano-bundler (~> 1.1)
+    capistrano-rvm (0.1.2)
+      capistrano (~> 3.0)
+      sshkit (~> 1.2)
+    capistrano-sidekiq (0.10.0)
+      capistrano
+      sidekiq (>= 3.4)
+    capistrano3-puma (8.0.0)
+      capistrano (~> 3.7)
+      capistrano-bundler
+      puma (>= 6.1, < 9.0)
+    caxlsx (4.2.0)
+      htmlentities (~> 4.3, >= 4.3.4)
+      marcel (~> 1.0)
+      nokogiri (~> 1.10, >= 1.10.4)
+      rubyzip (>= 1.3.0, < 3)
+    cbor (0.5.10.1)
+    chronic (0.10.2)
+    chunky_png (1.3.10)
+    city-state (0.1.0)
+      rubyzip (>= 1.1)
+    climate_control (0.2.0)
+    cocaine (0.5.8)
+      climate_control (>= 0.0.3, < 1.0)
+    coderay (1.1.3)
+    coercible (1.0.0)
+      descendants_tracker (~> 0.0.1)
+    coffee-rails (5.0.0)
+      coffee-script (>= 2.2.0)
+      railties (>= 5.2.0)
+    coffee-script (2.4.1)
+      coffee-script-source
+      execjs
+    coffee-script-source (1.12.2)
+    concurrent-ruby (1.3.6)
+    connection_pool (2.5.5)
+    cose (1.3.1)
+      cbor (~> 0.5.9)
+      openssl-signature_algorithm (~> 1.0)
+    crass (1.0.6)
+    csv (3.3.0)
+    daemons (1.2.6)
+    date (3.5.1)
+    debug (1.11.1)
+      irb (~> 1.10)
+      reline (>= 0.3.8)
+    declarative (0.0.20)
+    dentaku (3.5.4)
+      bigdecimal
+      concurrent-ruby
+    descendants_tracker (0.0.4)
+      thread_safe (~> 0.3, >= 0.3.1)
+    devise (4.9.4)
+      bcrypt (~> 3.0)
+      orm_adapter (~> 0.1)
+      railties (>= 4.1.0)
+      responders
+      warden (~> 1.2.3)
+    devise-two-factor (5.1.0)
+      activesupport (~> 7.0)
+      devise (~> 4.0)
+      railties (~> 7.0)
+      rotp (~> 6.0)
+    diff-lcs (1.6.2)
+    domain_name (0.5.20170404)
+      unf (>= 0.0.5, < 1.0.0)
+    draper (4.0.6)
+      actionpack (>= 5.0)
+      activemodel (>= 5.0)
+      activemodel-serializers-xml (>= 1.0)
+      activesupport (>= 5.0)
+      request_store (>= 1.0)
+      ruby2_keywords
+    drb (2.2.3)
+    dry-core (1.0.0)
+      concurrent-ruby (~> 1.0)
+      zeitwerk (~> 2.6)
+    dry-inflector (1.1.0)
+    dry-logic (1.5.0)
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.0, < 2)
+      zeitwerk (~> 2.6)
+    dry-types (1.7.1)
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.0)
+      dry-inflector (~> 1.0)
+      dry-logic (~> 1.4)
+      zeitwerk (~> 2.6)
+    elastic-apm (4.1.0)
+      concurrent-ruby (~> 1.0)
+      http (>= 3.0)
+    elasticsearch (7.5.0)
+      elasticsearch-api (= 7.5.0)
+      elasticsearch-transport (= 7.5.0)
+    elasticsearch-api (7.5.0)
+      multi_json
+    elasticsearch-transport (7.5.0)
+      faraday (>= 0.14, < 1)
+      multi_json
+    equalizer (0.0.11)
+    erb (6.0.4)
+    erd (0.8.2)
+      nokogiri
+      ruby-graphviz
+    erubi (1.13.1)
+    et-orbi (1.2.6)
+      tzinfo
+    ethon (0.18.0)
+      ffi (>= 1.15.0)
+      logger
+    execjs (2.10.1)
+    factory_bot (5.2.0)
+      activesupport (>= 4.2.0)
+    factory_bot_rails (5.2.0)
+      factory_bot (~> 5.2.0)
+      railties (>= 4.2.0)
+    faraday (0.17.5)
+      multipart-post (>= 1.2, < 3)
+    faraday_middleware-aws-sigv4 (0.3.0)
+      aws-sigv4 (~> 1.0)
+      faraday (>= 0.15)
+    ffi (1.17.4)
+    ffi (1.17.4-arm64-darwin)
+    ffi (1.17.4-x86_64-linux-gnu)
+    ffi-compiler (1.0.1)
+      ffi (>= 1.0.0)
+      rake
+    firebase (0.2.8)
+      googleauth
+      httpclient (>= 2.5.3)
+      json
+    font-awesome-sass (5.6.1)
+      sassc (>= 1.11)
+    fugit (1.5.2)
+      et-orbi (~> 1.1, >= 1.1.8)
+      raabro (~> 1.4)
+    fuzzy-string-match (1.0.1)
+      RubyInline (>= 3.8.6)
+    gapic-common (0.3.4)
+      google-protobuf (~> 3.12, >= 3.12.2)
+      googleapis-common-protos (>= 1.3.9, < 2.0)
+      googleapis-common-protos-types (>= 1.0.4, < 2.0)
+      googleauth (~> 0.9)
+      grpc (~> 1.25)
+    geocoder (1.5.0)
+    geokit (1.11.0)
+    globalid (1.3.0)
+      activesupport (>= 6.1)
+    google-api-client (0.52.0)
+      addressable (~> 2.5, >= 2.5.1)
+      googleauth (~> 0.9)
+      httpclient (>= 2.8.1, < 3.0)
+      mini_mime (~> 1.0)
+      representable (~> 3.0)
+      retriable (>= 2.0, < 4.0)
+      rexml
+      signet (~> 0.12)
+    google-cloud-core (1.5.0)
+      google-cloud-env (~> 1.0)
+      google-cloud-errors (~> 1.0)
+    google-cloud-dialogflow (0.8.0)
+      google-gax (~> 1.7)
+      googleapis-common-protos (>= 1.3.9, < 2.0)
+    google-cloud-env (1.3.0)
+      faraday (~> 0.11)
+    google-cloud-errors (1.0.1)
+    google-cloud-language (1.2.1)
+      google-cloud-core (~> 1.5)
+      google-cloud-language-v1 (~> 0.1)
+      google-cloud-language-v1beta2 (~> 0.1)
+    google-cloud-language-v1 (0.2.6)
+      gapic-common (~> 0.3)
+      google-cloud-errors (~> 1.0)
+    google-cloud-language-v1beta2 (0.2.6)
+      gapic-common (~> 0.3)
+      google-cloud-errors (~> 1.0)
+    google-cloud-translate (2.1.1)
+      faraday (~> 0.13)
+      google-cloud-core (~> 1.2)
+      google-gax (~> 1.8)
+      googleapis-common-protos (>= 1.3.9, < 2.0)
+      googleapis-common-protos-types (>= 1.0.4, < 2.0)
+    google-gax (1.8.1)
+      google-protobuf (~> 3.9)
+      googleapis-common-protos (>= 1.3.9, < 2.0)
+      googleauth (~> 0.9)
+      grpc (~> 1.24)
+      rly (~> 0.2.3)
+    google-protobuf (3.25.8)
+    google-protobuf (3.25.8-arm64-darwin)
+    google-protobuf (3.25.8-x86_64-linux)
+    googleapis-common-protos (1.3.10)
+      google-protobuf (~> 3.11)
+      googleapis-common-protos-types (>= 1.0.5, < 2.0)
+      grpc (~> 1.27)
+    googleapis-common-protos-types (1.20.0)
+      google-protobuf (>= 3.18, < 5.a)
+    googleauth (0.10.0)
+      faraday (~> 0.12)
+      jwt (>= 1.4, < 3.0)
+      memoist (~> 0.16)
+      multi_json (~> 1.11)
+      os (>= 0.9, < 2.0)
+      signet (~> 0.12)
+    grape (1.8.0)
+      activesupport (>= 5)
+      builder
+      dry-types (>= 1.1)
+      mustermann-grape (~> 1.0.0)
+      rack (>= 1.3.0)
+      rack-accept
+    grape-jbuilder (0.2.0)
+      grape (>= 0.3)
+      i18n
+      jbuilder
+      tilt
+      tilt-jbuilder (>= 0.4.0)
+    grape-swagger (1.6.1)
+      grape (~> 1.3)
+    grape_logging (2.1.1)
+      grape (< 2.4.0)
+      rack
+    grape_on_rails_routes (0.3.2)
+      rails (>= 3.1.1)
+    groupdate (4.1.2)
+      activesupport (>= 4.2)
+    grpc (1.81.0)
+      google-protobuf (>= 3.25, < 5.0)
+      googleapis-common-protos-types (~> 1.0)
+    grpc (1.81.0-arm64-darwin)
+      google-protobuf (>= 3.25, < 5.0)
+      googleapis-common-protos-types (~> 1.0)
+    grpc (1.81.0-x86_64-linux-gnu)
+      google-protobuf (>= 3.25, < 5.0)
+      googleapis-common-protos-types (~> 1.0)
+    haml (6.4.0)
+      temple (>= 0.8.2)
+      thor
+      tilt
+    hashie (5.0.0)
+    hashie-forbidden_attributes (0.1.1)
+      hashie (>= 3.0)
+    htmlentities (4.4.2)
+    http (4.4.1)
+      addressable (~> 2.3)
+      http-cookie (~> 1.0)
+      http-form_data (~> 2.2)
+      http-parser (~> 1.2.0)
+    http-cookie (1.0.3)
+      domain_name (~> 0.5)
+    http-form_data (2.3.0)
+    http-parser (1.2.3)
+      ffi-compiler (>= 1.0, < 2.0)
+    httparty (0.22.0)
+      csv
+      mini_mime (>= 1.0.0)
+      multi_xml (>= 0.5.2)
+    httpclient (2.8.3)
+    i18n (1.14.8)
+      concurrent-ruby (~> 1.0)
+    ice_nine (0.11.2)
+    inflecto (0.0.2)
+    io-console (0.8.2)
+    irb (1.18.0)
+      pp (>= 0.6.0)
+      prism (>= 1.3.0)
+      rdoc (>= 4.0.0)
+      reline (>= 0.4.2)
+    jbuilder (2.13.0)
+      actionview (>= 5.0.0)
+      activesupport (>= 5.0.0)
+    jmespath (1.6.2)
+    jquery-datatables (1.10.19.1)
+    jquery-rails (4.3.1)
+      rails-dom-testing (>= 1, < 3)
+      railties (>= 4.2.0)
+      thor (>= 0.14, < 2.0)
+    jquery-ui-rails (6.0.1)
+      railties (>= 3.2.16)
+    js-routes (1.4.1)
+      railties (>= 3.2)
+      sprockets-rails
+    json (2.7.1)
+    jwt (2.3.0)
+    kaminari (1.1.1)
+      activesupport (>= 4.1.0)
+      kaminari-actionview (= 1.1.1)
+      kaminari-activerecord (= 1.1.1)
+      kaminari-core (= 1.1.1)
+    kaminari-actionview (1.1.1)
+      actionview
+      kaminari-core (= 1.1.1)
+    kaminari-activerecord (1.1.1)
+      activerecord
+      kaminari-core (= 1.1.1)
+    kaminari-core (1.1.1)
+    koala (3.0.0)
+      addressable
+      faraday
+      json (>= 1.8)
+    kt-paperclip (7.3.0)
+      activemodel (>= 4.2.0)
+      activesupport (>= 4.2.0)
+      marcel (~> 1.0.1)
+      mime-types
+      terrapin (>= 0.6.0, < 2.0)
+    launchy (2.5.0)
+      addressable (~> 2.7)
+    letter_opener (1.10.0)
+      launchy (>= 2.2, < 4)
+    letter_opener_web (1.4.1)
+      actionmailer (>= 3.2)
+      letter_opener (~> 1.0)
+      railties (>= 3.2)
+    line-bot-api (1.14.1)
+    listen (3.0.8)
+      rb-fsevent (~> 0.9, >= 0.9.4)
+      rb-inotify (~> 0.9, >= 0.9.7)
+    logger (1.7.0)
+    loofah (2.25.1)
+      crass (~> 1.0.2)
+      nokogiri (>= 1.12.0)
+    mail (2.9.0)
+      logger
+      mini_mime (>= 0.1.1)
+      net-imap
+      net-pop
+      net-smtp
+    mailjet (1.7.3)
+      activesupport (>= 3.1.0)
+      rack (>= 1.4.0)
+      rest-client (>= 2.0.0)
+    marcel (1.0.4)
+    matrix (0.4.3)
+    memoist (0.16.2)
+    meta_request (0.8.6)
+      rack-contrib (>= 1.1, < 3)
+      railties (>= 3.0.0, < 9)
+    method_source (1.1.0)
+    mime-types (3.7.0)
+      logger
+      mime-types-data (~> 3.2025, >= 3.2025.0507)
+    mime-types-data (3.2026.0414)
+    mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
+    minitest (6.0.6)
+      drb (~> 2.0)
+      prism (~> 1.5)
+    momentjs-rails (2.20.1)
+      railties (>= 3.1)
+    msgpack (1.8.1)
+    multi_json (1.15.0)
+    multi_xml (0.6.0)
+    multipart-post (2.2.3)
+    mustermann (3.1.1)
+    mustermann-grape (1.0.2)
+      mustermann (>= 1.0.0)
+    mutex_m (0.3.0)
+    net-imap (0.5.14)
+      date
+      net-protocol
+    net-pop (0.1.2)
+      net-protocol
+    net-protocol (0.2.2)
+      timeout
+    net-scp (1.2.1)
+      net-ssh (>= 2.6.5)
+    net-smtp (0.5.1)
+      net-protocol
+    net-ssh (4.1.0)
+    netrc (0.11.0)
+    nio4r (2.7.5)
+    nokogiri (1.15.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    nokogiri (1.15.7-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.15.7-x86_64-linux)
+      racc (~> 1.4)
+    oauth2 (2.0.6)
+      faraday (>= 0.17.3, < 3.0)
+      jwt (>= 1.0, < 3.0)
+      multi_xml (~> 0.5)
+      rack (>= 1.2, < 3)
+      rash_alt (>= 0.4, < 1)
+      version_gem (~> 1.1)
+    observer (0.1.2)
+    omniauth (1.9.1)
+      hashie (>= 3.4.6)
+      rack (>= 1.6.2, < 3)
+    omniauth-facebook (5.0.0)
+      omniauth-oauth2 (~> 1.2)
+    omniauth-google-oauth2 (0.8.0)
+      jwt (>= 2.0)
+      omniauth (>= 1.1.1)
+      omniauth-oauth2 (>= 1.6)
+    omniauth-oauth2 (1.7.3)
+      oauth2 (>= 1.4, < 3)
+      omniauth (>= 1.9, < 3)
+    omniauth-saml (1.10.3)
+      omniauth (~> 1.3, >= 1.3.2)
+      ruby-saml (~> 1.9)
+    openssl (3.3.0)
+    openssl-signature_algorithm (1.3.0)
+      openssl (> 2.0)
+    order_as_specified (1.3)
+      activerecord (>= 4.0.1)
+    orm_adapter (0.5.0)
+    os (1.1.1)
+    paranoia (3.1.0)
+      activerecord (>= 7, < 8.2)
+    parser (2.4.0.0)
+      ast (~> 2.2)
+    pdf-core (0.6.1)
+    pg (1.6.3)
+    pg (1.6.3-arm64-darwin)
+    pg (1.6.3-x86_64-linux)
+    pg_search (2.3.6)
+      activerecord (>= 5.2)
+      activesupport (>= 5.2)
+    pkg-config (1.5.6)
+    powerpack (0.1.1)
+    pp (0.6.3)
+      prettyprint
+    prawn (2.1.0)
+      pdf-core (~> 0.6.1)
+      ttfunk (~> 1.4.0)
+    prawn-table (0.2.2)
+      prawn (>= 1.3.0, < 3.0.0)
+    prettyprint (0.2.0)
+    prism (1.9.0)
+    pry (0.16.0)
+      coderay (~> 1.1)
+      method_source (~> 1.0)
+      reline (>= 0.6.0)
+    pry-rails (0.3.11)
+      pry (>= 0.13.0)
+    psych (5.4.0)
+      date
+      stringio
+    public_suffix (4.0.6)
+    puma (6.4.3)
+      nio4r (~> 2.0)
+    raabro (1.4.0)
+    racc (1.8.1)
+    rack (2.2.23)
+    rack-accept (0.4.5)
+      rack (>= 0.4)
+    rack-contrib (2.5.0)
+      rack (< 4)
+    rack-cors (1.0.3)
+    rack-mini-profiler (2.1.0)
+      rack (>= 1.2.0)
+    rack-protection (2.0.2)
+      rack
+    rack-session (1.0.2)
+      rack (< 3)
+    rack-test (2.2.0)
+      rack (>= 1.3)
+    rackup (1.0.1)
+      rack (< 3)
+      webrick
+    rails (7.1.3.4)
+      actioncable (= 7.1.3.4)
+      actionmailbox (= 7.1.3.4)
+      actionmailer (= 7.1.3.4)
+      actionpack (= 7.1.3.4)
+      actiontext (= 7.1.3.4)
+      actionview (= 7.1.3.4)
+      activejob (= 7.1.3.4)
+      activemodel (= 7.1.3.4)
+      activerecord (= 7.1.3.4)
+      activestorage (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      bundler (>= 1.15.0)
+      railties (= 7.1.3.4)
+    rails-dom-testing (2.3.0)
+      activesupport (>= 5.0.0)
+      minitest
+      nokogiri (>= 1.6)
+    rails-html-sanitizer (1.7.0)
+      loofah (~> 2.25)
+      nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
+    rails_12factor (0.0.3)
+      rails_serve_static_assets
+      rails_stdout_logging
+    rails_serve_static_assets (0.0.5)
+    rails_stdout_logging (0.0.5)
+    railties (7.1.3.4)
+      actionpack (= 7.1.3.4)
+      activesupport (= 7.1.3.4)
+      irb
+      rackup (>= 1.0.0)
+      rake (>= 12.2)
+      thor (~> 1.0, >= 1.2.2)
+      zeitwerk (~> 2.6)
+    rainbow (2.2.1)
+    rake (13.4.2)
+    rash_alt (0.4.12)
+      hashie (>= 3.4)
+    rb-fsevent (0.11.2)
+    rb-inotify (0.11.1)
+      ffi (~> 1.0)
+    rb-readline (0.5.5)
+    rbtree (0.4.6)
+    rdoc (7.2.0)
+      erb
+      psych (>= 4.0.0)
+      tsort
+    recursive-open-struct (1.1.3)
+    redis (4.8.1)
+    reline (0.6.3)
+      io-console (~> 0.5)
+    remotipart (1.4.4)
+    remove_emoji (4.0.0)
+    representable (3.2.0)
+      declarative (< 0.1.0)
+      trailblazer-option (>= 0.1.1, < 0.2.0)
+      uber (< 0.2.0)
+    request_store (1.7.0)
+      rack (>= 1.4)
+    responders (3.2.0)
+      actionpack (>= 7.0)
+      railties (>= 7.0)
+    rest-client (2.0.1)
+      http-cookie (>= 1.0.2, < 2.0)
+      mime-types (>= 1.16, < 4.0)
+      netrc (~> 0.8)
+    retriable (3.1.2)
+    rexml (3.2.5)
+    rly (0.2.3)
+    rmagick (5.4.4)
+      observer (~> 0.1)
+      pkg-config (~> 1.4)
+    roo (2.7.1)
+      nokogiri (~> 1)
+      rubyzip (~> 1.1, < 2.0.0)
+    roo-xls (1.2.0)
+      nokogiri
+      roo (>= 2.0.0, < 3)
+      spreadsheet (> 0.9.0)
+    rotp (6.3.0)
+    rounding (1.0.1)
+    rqrcode (0.10.1)
+      chunky_png (~> 1.0)
+    rqrcode_png (0.1.5)
+      chunky_png
+      rqrcode
+    rspec-core (3.13.6)
+      rspec-support (~> 3.13.0)
+    rspec-expectations (3.13.5)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-mocks (3.13.8)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-rails (7.1.1)
+      actionpack (>= 7.0)
+      activesupport (>= 7.0)
+      railties (>= 7.0)
+      rspec-core (~> 3.13)
+      rspec-expectations (~> 3.13)
+      rspec-mocks (~> 3.13)
+      rspec-support (~> 3.13)
+    rspec-support (3.13.7)
+    rubocop (0.46.0)
+      parser (>= 2.3.1.1, < 3.0)
+      powerpack (~> 0.1)
+      rainbow (>= 1.99.1, < 3.0)
+      ruby-progressbar (~> 1.7)
+      unicode-display_width (~> 1.0, >= 1.0.1)
+    ruby-graphviz (1.2.5)
+      rexml
+    ruby-ole (1.2.12.1)
+    ruby-progressbar (1.8.1)
+    ruby-saml (1.12.2)
+      nokogiri (>= 1.10.5)
+      rexml
+    ruby2_keywords (0.0.5)
+    ruby_http_client (3.5.5)
+    rubyzip (1.3.0)
+    safety_net_attestation (0.4.0)
+      jwt (~> 2.0)
+    sass (3.7.4)
+      sass-listen (~> 4.0.0)
+    sass-listen (4.0.0)
+      rb-fsevent (~> 0.9, >= 0.9.4)
+      rb-inotify (~> 0.9, >= 0.9.7)
+    sass-rails (6.0.0)
+      sassc-rails (~> 2.1, >= 2.1.1)
+    sassc (2.4.0)
+      ffi (~> 1.9)
+    sassc-rails (2.1.2)
+      railties (>= 4.0.0)
+      sassc (>= 2.0)
+      sprockets (> 3.0)
+      sprockets-rails
+      tilt
+    searchkick (4.6.3)
+      activemodel (>= 5)
+      elasticsearch (>= 6, < 7.14)
+      hashie
+    select2-rails (4.0.13)
+    sendgrid-ruby (6.7.0)
+      ruby_http_client (~> 3.4)
+    sidekiq (5.1.3)
+      concurrent-ruby (~> 1.0)
+      connection_pool (~> 2.2, >= 2.2.0)
+      rack-protection (>= 1.5.0)
+      redis (>= 3.3.5, < 5)
+    sidekiq-cron (1.2.0)
+      fugit (~> 1.1)
+      sidekiq (>= 4.2.1)
+    signet (0.12.0)
+      addressable (~> 2.3)
+      faraday (~> 0.9)
+      jwt (>= 1.5, < 3.0)
+      multi_json (~> 1.10)
+    simple_calendar (2.3.0)
+      rails (>= 3.0)
+    sorted_set (1.1.0)
+      rbtree
+    spreadsheet (1.1.8)
+      ruby-ole (>= 1.0)
+    sprockets (4.2.2)
+      concurrent-ruby (~> 1.0)
+      logger
+      rack (>= 2.2.4, < 4)
+    sprockets-rails (3.5.2)
+      actionpack (>= 6.1)
+      activesupport (>= 6.1)
+      sprockets (>= 3.0.0)
+    sshkit (1.13.1)
+      net-scp (>= 1.1.2)
+      net-ssh (>= 2.8.0)
+    stringio (3.2.0)
+    stripe (5.22.0)
+    telegram-bot-ruby (0.8.6.1)
+      faraday
+      inflecto
+      virtus
+    temple (0.10.4)
+    terrapin (1.1.1)
+      climate_control
+    thor (1.5.0)
+    thread_safe (0.3.6)
+    tilt (2.7.0)
+    tilt-jbuilder (0.7.1)
+      jbuilder
+      tilt (>= 1.3.0, < 3)
+    timeout (0.6.1)
+    tpm-key_attestation (0.14.1)
+      bindata (~> 2.4)
+      openssl (> 2.0)
+      openssl-signature_algorithm (~> 1.0)
+    trailblazer-option (0.1.2)
+    tsort (0.2.0)
+    ttfunk (1.4.0)
+    twilio-ruby (5.70.0)
+      faraday (>= 0.9, < 3.0)
+      jwt (>= 1.5, <= 2.5)
+      nokogiri (>= 1.6, < 2.0)
+    typhoeus (1.4.1)
+      ethon (>= 0.9.0)
+    tzinfo (2.0.6)
+      concurrent-ruby (~> 1.0)
+    uber (0.1.0)
+    uglifier (3.2.0)
+      execjs (>= 0.3.0, < 3)
+    unf (0.1.4)
+      unf_ext
+    unf_ext (0.0.7.3)
+    unicode-display_width (1.2.1)
+    uniform_notifier (1.18.0)
+    version_gem (1.1.0)
+    virtus (1.0.5)
+      axiom-types (~> 0.1)
+      coercible (~> 1.0)
+      descendants_tracker (~> 0.0, >= 0.0.3)
+      equalizer (~> 0.0, >= 0.0.9)
+    warden (1.2.9)
+      rack (>= 2.0.9)
+    web-console (4.2.1)
+      actionview (>= 6.0.0)
+      activemodel (>= 6.0.0)
+      bindex (>= 0.4.0)
+      railties (>= 6.0.0)
+    webauthn (3.4.1)
+      android_key_attestation (~> 0.3.0)
+      bindata (~> 2.4)
+      cbor (~> 0.5.9)
+      cose (~> 1.1)
+      openssl (>= 2.2)
+      safety_net_attestation (~> 0.4.0)
+      tpm-key_attestation (~> 0.14.0)
+    webrick (1.9.2)
+    websocket-driver (0.8.0)
+      base64
+      websocket-extensions (>= 0.1.0)
+    websocket-extensions (0.1.5)
+    week_of_month (1.2.6)
+    whenever (0.10.0)
+      chronic (>= 0.6.3)
+    wicked_pdf (1.1.0)
+    wkhtmltopdf-binary (0.12.6.5)
+    zeitwerk (2.8.2)
+
+PLATFORMS
+  arm64-darwin
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  actionpack
+  activerecord-import (>= 1.0)
+  adminlte2-rails
+  ajax-datatables-rails
+  annotate (>= 3.1.1)
+  api-pagination
+  audited (~> 5.6.0)
+  awesome_print
+  aws-sdk-s3 (>= 1.120)
+  aws-sigv4 (>= 1.4)
+  bcrypt (~> 3.1.13)
+  bigdecimal (>= 2.5.5)
+  bootsnap
+  bootstrap-kaminari-views
+  bootstrap3-datetimepicker-rails (~> 4.17.47)
+  brakeman
+  browser
+  bullet (~> 8.1.2)
+  capistrano
+  capistrano-bundler
+  capistrano-rails
+  capistrano-rvm
+  capistrano-sidekiq
+  capistrano3-puma (>= 5.0)
+  caxlsx (~> 4.0)
+  city-state
+  ckeditor!
+  coffee-rails (~> 5.0)
+  daemons
+  debug
+  dentaku
+  devise
+  devise-two-factor (~> 5.1.0)
+  draper (>= 4.0.0)
+  elastic-apm (~> 4.1.0)
+  elasticsearch
+  erd
+  factory_bot_rails (~> 5.0)
+  faraday_middleware-aws-sigv4
+  figaro!
+  firebase
+  font-awesome-sass
+  fuzzy-string-match
+  geocoder
+  geokit
+  google-api-client
+  google-cloud-dialogflow
+  google-cloud-language
+  google-cloud-translate
+  googleauth
+  grape
+  grape-jbuilder
+  grape-swagger
+  grape_logging
+  grape_on_rails_routes
+  groupdate
+  grpc (>= 1.52.2)
+  haml
+  hashie
+  hashie-forbidden_attributes
+  httparty
+  jbuilder (~> 2.11)
+  jquery-datatables
+  jquery-rails
+  jquery-ui-rails
+  js-routes
+  json
+  jwt
+  kaminari
+  koala
+  kt-paperclip
+  letter_opener_web
+  line-bot-api
+  listen (~> 3.0.5)
+  mailjet
+  matrix
+  meta_request
+  mimemagic!
+  momentjs-rails (>= 2.9.0)
+  mqtt!
+  nokogiri (>= 1.15.7, < 1.16)
+  omniauth-facebook
+  omniauth-google-oauth2
+  omniauth-saml
+  order_as_specified
+  paperclip-av-transcoder!
+  paranoia (>= 3.0.0)
+  pg
+  pg_search (~> 2.3)
+  prawn
+  prawn-table
+  pry-rails
+  puma (~> 6.4.0)
+  rack (>= 2.0.9)
+  rack-cors
+  rack-mini-profiler
+  rails (~> 7.1.3.4)
+  rails_12factor
+  rb-readline
+  recursive-open-struct (~> 1.1.1)
+  redis (~> 4.0)
+  remotipart (~> 1.2)
+  remove_emoji (>= 3.0)
+  rest-client
+  rmagick
+  roo (~> 2.7.0)
+  roo-xls
+  rounding
+  rqrcode_png
+  rspec-rails (>= 6.0)
+  rubocop (~> 0.46.0)
+  ruby-saml (~> 1.12.1)
+  sass-rails (~> 6.0)
+  searchkick
+  select2-rails
+  sendgrid-ruby
+  sidekiq
+  sidekiq-cron (~> 1.1)
+  simple_calendar (~> 2.0)
+  sorted_set
+  stripe
+  telegram-bot-ruby
+  thor (~> 1.0)
+  twilio-ruby
+  typhoeus
+  uglifier (>= 1.3.0)
+  web-console (~> 4.2)
+  webauthn (~> 3.4)
+  week_of_month
+  whenever
+  wicked_pdf
+  wkhtmltopdf-binary
+
+RUBY VERSION
+   ruby 3.2.6p234
+
+BUNDLED WITH
+   2.3.19
